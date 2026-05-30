@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoRepara</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    >
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <img src="./assets/logo.jpeg" alt="Logo TecnoRepara">
+            </div>
+            <nav>
+                <ul>
+                    <li class="active">
+                        <a href="#">
+                            <i class="fa-solid fa-chart-line"></i>
+                            Dashboard
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./pages/products.html">
+                            <i class="fa-solid fa-box"></i>
+                            Productos
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./pages/categories.html">
+                            <i class="fa-solid fa-layer-group"></i>
+                            Categorías
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./pages/movements.html">
+                            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                            Movimientos
+                        </a>
+                    </li>
+                    <li>
+                        <a href="./pages/alerts.html">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                            Alertas
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="content">
+            <header class="header">
+                <h1>TecnoRepara</h1>
+            </header>
+            <section class="cards">
+                <div class="card">
+                    <div>
+                        <h4>Total Productos</h4>
+                        <h2 id="totalProducts">0</h2>
+                    </div>
+                    <i class="fa-solid fa-box card-icon blue"></i>
+                </div>
+                <div class="card">
+                    <div>
+                        <h4>Categorías</h4>
+                        <h2 id="totalCategories">0</h2>
+                    </div>
+                    <i class="fa-solid fa-layer-group card-icon orange"></i>
+                </div>
+                <div class="card">
+                    <div>
+                        <h4>Movimientos</h4>
+                        <h2 id="totalMovements">0</h2>
+                    </div>
+                    <i class="fa-solid fa-arrow-right-arrow-left card-icon green"></i>
+                </div>
+                <div class="card">
+                    <div>
+                        <h4>Stock Bajo</h4>
+                        <h2 id="lowStock">0</h2>
+                    </div>
+                    <i class="fa-solid fa-triangle-exclamation card-icon red"></i>
+                </div>
+            </section>
+            <section class="dashboard-content">
+                <h2>
+                    Productos con Stock Bajo
+                </h2>
+                <div id="lowStockContainer">
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="./js/config.js"></script>
+    <script src="./js/dashboard.js"></script>
+</body>
+</html>

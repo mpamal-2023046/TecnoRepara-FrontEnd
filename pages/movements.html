@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movimientos</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+<div class="container">
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="../assets/logo.jpeg" alt="Logo TecnoRepara">
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="../index.html">
+                        <i class="fa-solid fa-chart-line"></i>
+                        Dashboard
+                    </a>
+                </li>
+                <li>
+                    <a href="./products.html">
+                        <i class="fa-solid fa-box"></i>
+                        Productos
+                    </a>
+                </li>
+                <li>
+                    <a href="./categories.html">
+                        <i class="fa-solid fa-layer-group"></i>
+                        Categorías
+                    </a>
+                </li>
+                <li class="active">
+                    <a href="#">
+                        <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                        Movimientos
+                    </a>
+                </li>
+                <li>
+                    <a href="../pages/alerts.html">
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+                        Alertas
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <div class="header">
+            <h1>Movimientos de Inventario</h1>
+        </div>
+        <button
+            class="btn btn-success"
+            id="btnOpenMovementModal">
+            Nuevo Movimiento
+        </button>
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Producto</th>
+                        <th>Tipo</th>
+                        <th>Cantidad</th>
+                        <th>Descripción</th>
+                        <th>Fecha</th>
+                    </tr>
+                </thead>
+                <tbody id="movementsTable">
+                </tbody>
+            </table>
+        </div>
+    </main>
+</div>
+
+<div class="modal" id="movementModal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2>Nuevo Movimiento</h2>
+            <button id="closeMovementModal">
+                ✕
+            </button>
+        </div>
+        <form id="movementForm">
+            <div class="form-group">
+                <label>Producto</label>
+                <select id="movementProduct" required>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Tipo</label>
+                <select id="movementType" required>
+                    <option value="ENTRY">
+                        Entrada
+                    </option>
+                    <option value="EXIT">
+                        Salida
+                    </option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Cantidad</label>
+                <input
+                    type="number"
+                    id="movementQuantity"
+                    min="1"
+                    required>
+            </div>
+            <div class="form-group">
+                <label>Descripción</label>
+                <textarea
+                    id="movementDescription"
+                    required>
+                </textarea>
+            </div>
+            <button
+                class="btn btn-success">
+                Guardar
+            </button>
+        </form>
+    </div>
+</div>
+<script src="../js/config.js"></script>
+<script src="../js/movements.js"></script>
+
+</body>
+</html>
